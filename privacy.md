@@ -1,6 +1,6 @@
 # Privacy Policy – Glow Bible App
 
-**Last updated:** 16.03.2026
+**Last updated:** 13 December 2026
 
 Glow ("we", "our", or "us") respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use the Glow Bible App.
 
@@ -21,22 +21,27 @@ If you create an account (Sign in with Apple, Google, or email/password), we col
 When you use the app, we store:
 
 - Bible highlights (book, chapter, verse, color)  
-- Notes on Bible verses (text and visibility setting)  
+- Notes on Bible verses, visibility settings, tags and any photos you attach  
 - Reading progress and app settings (e.g., font size, denomination preference)  
-- Chat conversations with the AI assistant ("Biblica")
+- Chat conversations with Glow AI
 
 ## Usage & Analytics Data
 
-We collect anonymized analytics data to understand how the app is used and to improve the experience. This includes:
+If you opt in to Usage analytics, Glow sends events to PostHog EU with your internal Glow account ID. We use these events to see which features people use and where they encounter problems. You can use Glow without opting in. Change your choice at any time under Profile → Settings → Usage analytics. Turning it off stops future app analytics on that device.
 
-- Feature interactions (e.g., opening chapters, saving highlights, using the AI assistant)  
-- Session duration and frequency of use  
-- Device type and operating system version  
-- App version  
+Events can include app launches, screens, Bible book and chapter numbers, listening time, search length and result counts, subscription screens, device model, software versions and sign-in method. PostHog can infer an approximate city or country from your IP address. This does not require GPS access.
 
-This data is collected via **PostHog**, a privacy-friendly analytics platform. Events are associated with an anonymous device identifier and do not contain the content of your notes or highlights.
+Glow does not send your email address, note text, Bible text, search terms, chat messages, attached images or voice recordings to PostHog as event properties. Session replay is disabled in the current app.
 
-Learn more: https://posthog.com/privacy
+## Voice Dictation
+
+Dictation in Glow AI is optional. Before your first recording, Glow asks for your consent to transcription and permission to use the microphone. If you cancel while recording, Glow discards the audio on your device. When you stop or reach five minutes, Glow sends the recording through a Supabase Edge Function to OpenAI to convert it to text.
+
+Glow processes the audio in memory and does not save a recording. To enforce daily limits, Glow stores the date, total recording duration and request count with your account ID. You can edit or discard the transcript. It becomes part of your chat history only if you send it.
+
+## Purchases and Subscriptions
+
+Apple processes payments. RevenueCat uses your app user ID, purchase history and subscription status to verify purchases, restore access and manage Glow Pro. We also use RevenueCat to measure subscription performance. Glow stores subscription updates in Supabase to check access. We do not receive your full payment card details.
 
 ## AI Usage Data
 
@@ -58,7 +63,8 @@ We use collected data to:
 - Synchronize your highlights, notes, and settings across devices  
 - Power the AI chat assistant ("Biblica")  
 - Personalize AI responses based on user settings such as denomination  
-- Analyze feature usage to improve the app  
+- Analyze feature usage with your consent to improve the app  
+- Verify purchases and restore subscriptions  
 - Fix bugs and improve performance  
 
 ---
@@ -70,9 +76,10 @@ Your data is stored and processed using the following services:
 | Service | Purpose | Privacy Policy |
 |--------|--------|---------------|
 | Supabase | Authentication, database, cloud storage | https://supabase.com/privacy |
-| OpenAI | AI chat responses | https://openai.com/privacy |
-| PostHog | Anonymous usage analytics | https://posthog.com/privacy |
-| Apple / Google | Authentication services | Their respective policies |
+| OpenAI | AI chat responses, optional image input and voice transcription | https://openai.com/privacy |
+| PostHog EU | Optional app usage analytics linked to your account ID | https://posthog.com/privacy |
+| RevenueCat | Subscription management and purchase analytics | https://www.revenuecat.com/privacy/ |
+| Apple / Google | Authentication services and, for Apple, App Store billing | Their respective policies |
 
 Prompts sent to the AI assistant may be processed by **OpenAI** to generate responses.
 
@@ -86,7 +93,9 @@ You can delete your account directly in the app under:
 
 **Profile → Settings → Delete Account**
 
-Upon deletion, your personal data (highlights, notes, settings) will be permanently removed.
+Deleting your account removes your profile and associated content, including notes, highlights and reading progress. Some records may be retained for security, billing, backups or legal obligations. Deleting your account does not cancel an App Store subscription. You can manage subscriptions in your Apple Account settings.
+
+[Read the full privacy notice for the app and website](https://www.glow-bible.com/privacy), including information about your rights and how to contact us.
 
 Alternatively, contact us at:
 
